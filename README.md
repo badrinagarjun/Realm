@@ -24,7 +24,13 @@ Intelligent academic companion designed for university learners. Submit PDF docu
 - Groq API authentication key
 - HuggingFace access token (not mandatory)
 
-## Quick Start with Docker
+## Quick Start with Docker (Optional)
+
+**Requirements:**
+- Docker Desktop installed ([Download here](https://www.docker.com/products/docker-desktop/))
+- Groq API key
+
+**Steps:**
 
 1. Clone repository:
 ```bash
@@ -34,24 +40,53 @@ cd Realm
 
 2. Create environment file:
 ```bash
-cp .env.example .env
-# Edit .env and add your GROQ_API_KEY
+# Windows
+copy .env.example backend\.env
+
+# Linux/Mac
+cp .env.example backend/.env
 ```
 
-3. Launch application:
+Edit `backend/.env` and add your `GROQ_API_KEY`
+
+3. Build and launch containers:
 ```bash
-docker-compose up
+docker-compose up --build
 ```
 
 4. Access application:
 - Frontend: `http://localhost:3000`
 - Backend API: `http://localhost:8000`
-- API Docs: `http://localhost:8000/docs`
+- API Documentation: `http://localhost:8000/docs`
 
 5. Stop application:
 ```bash
+# Stop containers
 docker-compose down
+
+# Stop and remove volumes (reset database)
+docker-compose down -v
 ```
+
+**Docker Commands:**
+```bash
+# Run in background
+docker-compose up -d
+
+# View logs
+docker-compose logs -f
+
+# Rebuild after code changes
+docker-compose up --build
+
+# Check container status
+docker-compose ps
+```
+
+**Cloud Docker (No local installation needed):**
+- Use [GitHub Codespaces](https://github.com/features/codespaces) - Docker pre-installed
+- Click "Code" → "Codespaces" → "Create codespace on main"
+- Run `docker-compose up` in the browser-based VS Code
 
 ## Setup Instructions (Manual)
 
