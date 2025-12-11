@@ -14,12 +14,46 @@ Intelligent academic companion designed for university learners. Submit PDF docu
 
 ## Prerequisites
 
+**Option 1: Docker (Recommended)**
+- Docker Desktop installed
+- Groq API authentication key
+
+**Option 2: Manual Setup**
 - Python 3.9 or higher
 - Node.js version 16 or newer
 - Groq API authentication key
 - HuggingFace access token (not mandatory)
 
-## Setup Instructions
+## Quick Start with Docker
+
+1. Clone repository:
+```bash
+git clone https://github.com/badrinagarjun/Realm.git
+cd Realm
+```
+
+2. Create environment file:
+```bash
+cp .env.example .env
+# Edit .env and add your GROQ_API_KEY
+```
+
+3. Launch application:
+```bash
+docker-compose up
+```
+
+4. Access application:
+- Frontend: `http://localhost:3000`
+- Backend API: `http://localhost:8000`
+- API Docs: `http://localhost:8000/docs`
+
+5. Stop application:
+```bash
+docker-compose down
+```
+
+## Setup Instructions (Manual)
 
 ### Backend Setup
 
