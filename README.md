@@ -2,6 +2,8 @@
 
 Intelligent academic companion designed for university learners. Submit PDF documents, PowerPoint presentations, and plain text materials to receive precise responses, content summaries, and assessment questions derived directly from your uploaded resources.
 
+📚 **[View detailed implementation documentation](IMPLEMENTATION.md)** - Learn how features are implemented under the hood!
+
 ## Technology Stack
 
 **Frontend**: React  
@@ -214,6 +216,23 @@ Campus/
 - Automated content condensation
 - Assessment creation (multiple-choice plus written-response)
 - Durable vector database persistence
+- Wikipedia integration for external knowledge
+- Multi-language support for responses
+- Automatic LLM fallback mechanism (4 model tiers)
+- Chat-based quiz generation
+- Brief vs. detailed response modes
+
+## Documentation
+
+For detailed implementation documentation including:
+- Architecture diagrams
+- Component explanations
+- Feature implementation details
+- Code examples
+- Performance optimizations
+- Testing strategies
+
+**See [IMPLEMENTATION.md](IMPLEMENTATION.md)** for the complete technical documentation.
 
 ## Troubleshooting
 
